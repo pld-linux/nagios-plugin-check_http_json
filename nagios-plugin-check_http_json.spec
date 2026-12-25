@@ -3,12 +3,12 @@
 %define		plugin	check_http_json
 Summary:	Nagios plugin to check HTTP JSON endpoints
 Name:		nagios-plugin-%{plugin}
-Version:	2.3.1
+Version:	2.4.0
 Release:	1
 License:	Apache v2.0
 Group:		Networking
 Source0:	https://github.com/drewkerrigan/nagios-http-json/archive/v%{version}/nagios-http-json-%{version}.tar.gz
-# Source0-md5:	03db12a51f9d86ef58c865b2d9e9ebdf
+# Source0-md5:	0f0d843c219580077b2381a4b53840ce
 URL:		https://github.com/drewkerrigan/nagios-http-json
 BuildRequires:	python3 >= 1:3.8
 Requires:	python3 >= 1:3.8
